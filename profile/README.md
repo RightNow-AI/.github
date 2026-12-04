@@ -59,7 +59,3 @@ RightNow AI is an NVIDIA Inception member, and our work on AI-generated CUDA ker
 - [picolm](https://github.com/RightNow-AI/picolm): run a 1-billion-parameter LLM on a 10-dollar board with 256 MB of RAM.
 - [RightNow GPU Database](https://github.com/RightNow-AI/RightNow-GPU-Database): specifications of 2,824 GPUs.
 - [awesome-dedicated-inference](https://github.com/RightNow-AI/awesome-dedicated-inference): who hosts a Hugging Face model on GPUs held for your company, compared.
-
-## History
-
-RightNow began as a code editor for CUDA development ([rightnow-cli](https://github.com/RightNow-AI/rightnow-cli) and [gpuci](https://github.com/RightNow-AI/gpuci) come from that time). The kernel expertise behind it now goes into optimizing and hosting models for companies.
