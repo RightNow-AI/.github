@@ -1,35 +1,53 @@
-<p align="center">
-  <a href="https://www.rightnowai.co"><img src="https://www.rightnowai.co/blogs/banners/optimize-hugging-face-model-for-production.png" alt="RightNow AI: optimize any Hugging Face model for production" width="760"></a>
-</p>
-
 <h1 align="center">RightNow AI</h1>
 
-<p align="center"><b>Bring any Hugging Face model. We tune it down to the GPU kernel and host it at full speed.</b></p>
+<p align="center"><b>RightNow AI tunes your model down to the GPU kernel for your GPU type, measures it beside the stock engine, and you buy the kit to serve it on your own GPUs.</b></p>
 
 <p align="center">
-  <a href="https://www.rightnowai.co/dedicated">Dedicated</a> &nbsp;|&nbsp;
-  <a href="https://www.rightnowai.co/research">Research</a> &nbsp;|&nbsp;
-  <a href="https://www.rightnowai.co/docs">Docs</a> &nbsp;|&nbsp;
+  <a href="https://www.rightnowai.co/docs/open-models/optimizations">Optimizations</a> &nbsp;|&nbsp;
+  <a href="https://status.rightnowai.co">Status</a> &nbsp;|&nbsp;
   <a href="https://x.com/rightnow_co">X</a> &nbsp;|&nbsp;
   <a href="https://huggingface.co/RightNowAI">Hugging Face</a>
 </p>
 
 ---
 
-## Own your AI instead of renting it
+## Optimized, then yours to serve
 
-RightNow AI (YC F26) is a GPU research lab. We take a model you choose, open or internal, optimize it down to the GPU kernel for your workload, and host it on private infrastructure held for your company. Your intelligence, fully optimized, becomes your moat.
+Name the model and your GPU type. We tune its kernels, and you serve the kit.
 
-- **Tuned to the GPU kernel** for your target speed and the load it must hold. Tuning is included in the hourly price.
-- **Private infrastructure**: replicas held for your workspace, under a model id of its own.
-- **Zero data retention**: we do not store your prompts or outputs.
-- **Proof before you pay**: a free quote, and a test run at your own load. A model that misses its target is not deployed.
+The work is kernel work: we fit tested kernels from our library to your model and GPU type, and build the serving setup around them. It is never only a change of server settings.
 
-If you run an open model in production, send us your heaviest workload. We will migrate it within a day and show you speed and cost side by side. **[Book your capacity now](https://www.rightnowai.co/dedicated#request)**
+Today a run takes a public text model from Hugging Face, in safetensors, whose weights fit on one B200. Gated models, such as Llama and Gemma, and private models are not offered yet.
 
-## Open-source kernel engines
+Each run measures the stock engine beside ours on the same GPU and the same load. We never promise a number before it. A change that would alter your model's outputs is never made without your yes.
 
-The tuning in every deployment comes from kernel work we publish in the open.
+Paid once, up front. No gain, no kit.
+
+The kit: the kernels and the serving setup for your model, to download and run on your own GPUs. No licence check and no usage meter on your machines.
+
+You keep all rights in your models, weights, data and traffic traces. RightNow uses them only for your runs, trains no model on them, and deletes them within 30 days after the run (90 from backups).
+
+Read the [Optimizations guide](https://www.rightnowai.co/docs/open-models/optimizations).
+
+## The RightNow CLI
+
+macOS and Linux:
+
+```sh
+curl -fsSL https://www.rightnowai.co/cli/install.sh | sh
+```
+
+Windows (PowerShell):
+
+```powershell
+irm https://www.rightnowai.co/cli/install.ps1 | iex
+```
+
+The kit steps run on Linux.
+
+## Open-source kernel projects
+
+Kernel work we publish in the open.
 
 | Project | What it does |
 |---|---|
@@ -44,18 +62,21 @@ The tuning in every deployment comes from kernel work we publish in the open.
 
 ## Research
 
-8 papers on arXiv, all on our [research page](https://www.rightnowai.co/research), among them:
+8 papers on arXiv, among them:
 
 - [AutoKernel: Autonomous GPU Kernel Optimization via Iterative Agent-Driven Search](https://arxiv.org/abs/2603.21331)
 - [AutoMegaKernel: A Statically-Checked Agent Harness for Self-Retargeting Megakernel Synthesis](https://arxiv.org/abs/2606.09682)
 - [TIDE: Token-Informed Depth Execution for Per-Token Early Exit in LLM Inference](https://arxiv.org/abs/2603.21365)
 - [StreamIndex: Memory-Bounded Compressed Sparse Attention via Streaming Top-k](https://arxiv.org/abs/2605.02568)
 
-RightNow AI is an NVIDIA Inception member, and our work on AI-generated CUDA kernels was endorsed by NVIDIA's Director of Accelerated Computing.
-
 ## Also from the lab
 
 - [OpenFang](https://github.com/RightNow-AI/openfang): an open-source agent operating system.
-- [picolm](https://github.com/RightNow-AI/picolm): run a 1-billion-parameter LLM on a 10-dollar board with 256 MB of RAM.
+- [picolm](https://github.com/RightNow-AI/picolm): run a 1-billion-parameter LLM on a small board with 256 MB of RAM.
 - [RightNow GPU Database](https://github.com/RightNow-AI/RightNow-GPU-Database): specifications of 2,824 GPUs.
-- [awesome-dedicated-inference](https://github.com/RightNow-AI/awesome-dedicated-inference): who hosts a Hugging Face model on GPUs held for your company, compared.
+
+RightNow also serves hosted open-weight models through the RightNow open models API, billed per token.
+
+---
+
+<p align="center">RightNow AI is a YC-backed GPU research lab.</p>
