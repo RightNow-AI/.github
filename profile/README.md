@@ -58,7 +58,6 @@ Kernel work we publish in the open.
 | [bonsai-turbo](https://github.com/RightNow-AI/bonsai-turbo) | A single-launch decode engine for ternary and 1-bit models. |
 | [StreamIndex](https://github.com/RightNow-AI/StreamIndex) | Memory-bounded compressed sparse attention via streaming top-k. |
 | [TIDE](https://github.com/RightNow-AI/TIDE) | Per-token early exit for LLM inference: skip the layers a token does not need. |
-| [autotree](https://github.com/RightNow-AI/autotree) | Tree execution for LLM inference: fork, merge and prune the KV cache per token. |
 
 ## Research
 
