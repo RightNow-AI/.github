@@ -74,8 +74,6 @@ Kernel work we publish in the open.
 - [picolm](https://github.com/RightNow-AI/picolm): run a 1-billion-parameter LLM on a small board with 256 MB of RAM.
 - [RightNow GPU Database](https://github.com/RightNow-AI/RightNow-GPU-Database): specifications of 2,824 GPUs.
 
-RightNow also serves hosted open-weight models through the RightNow open models API, billed per token.
-
 ---
 
 <p align="center">RightNow AI is a YC-backed GPU research lab.</p>
