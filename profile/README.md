@@ -17,7 +17,7 @@ Name the model and your GPU type. We tune its kernels, and you serve the kit.
 
 The work is kernel work: we fit tested kernels from our library to your model and GPU type, and build the serving setup around them. It is never only a change of server settings.
 
-Today a run takes a public text model from Hugging Face, in safetensors, whose weights fit on one B200. Gated models, such as Llama and Gemma, and private models are not offered yet.
+Name a Hugging Face model and your GPU type, and start the run in the console. Production runs on server GPUs today; optimization on your own local machine is coming.
 
 Each run measures the stock engine beside ours on the same GPU and the same load. We never promise a number before it. A change that would alter your model's outputs is never made without your yes.
 
