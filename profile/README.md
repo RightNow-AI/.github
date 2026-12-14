@@ -3,7 +3,7 @@
 <p align="center"><b>RightNow AI tunes your model down to the GPU kernel for your GPU type, measures it beside the stock engine, and you buy the kit to serve it on your own GPUs.</b></p>
 
 <p align="center">
-  <a href="https://www.rightnowai.co/docs/open-models/optimizations">Optimizations</a> &nbsp;|&nbsp;
+  <a href="https://www.rightnowai.co/docs/optimizations">Optimizations</a> &nbsp;|&nbsp;
   <a href="https://status.rightnowai.co">Status</a> &nbsp;|&nbsp;
   <a href="https://x.com/rightnow_co">X</a> &nbsp;|&nbsp;
   <a href="https://huggingface.co/RightNowAI">Hugging Face</a>
@@ -21,13 +21,13 @@ Today a run takes a public text model from Hugging Face, in safetensors, whose w
 
 Each run measures the stock engine beside ours on the same GPU and the same load. We never promise a number before it. A change that would alter your model's outputs is never made without your yes.
 
-Paid once, up front. No gain, no kit.
+The run is paid first. You buy a kit with a second payment, after you see the result.
 
 The kit: the kernels and the serving setup for your model, to download and run on your own GPUs. No licence check and no usage meter on your machines.
 
 You keep all rights in your models, weights, data and traffic traces. RightNow uses them only for your runs, trains no model on them, and deletes them within 30 days after the run (90 from backups).
 
-Read the [Optimizations guide](https://www.rightnowai.co/docs/open-models/optimizations).
+Read the [Optimizations guide](https://www.rightnowai.co/docs/optimizations).
 
 ## The RightNow CLI
 
