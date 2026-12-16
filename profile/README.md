@@ -17,11 +17,11 @@ Name the model and your GPU type. We tune its kernels, and you serve the kit.
 
 The work is kernel work: we fit tested kernels from our library to your model and GPU type, and build the serving setup around them. It is never only a change of server settings.
 
-Name a Hugging Face model and your GPU type, and start the run in the console. Production runs on server GPUs today; optimization on your own local machine is coming.
+Name a Hugging Face model and your GPU type, and start the run in the console. Production runs on server GPUs today; optimization on your own local machine is in development.
 
 Each run measures the stock engine beside ours on the same GPU and the same load. We never promise a number before it. A change that would alter your model's outputs is never made without your yes.
 
-The run is paid first. You buy a kit with a second payment, after you see the result.
+You see the run's price before you pay. You buy a kit only after you see the result, and you see its price first.
 
 The kit: the kernels and the serving setup for your model, to download and run on your own GPUs. No licence check and no usage meter on your machines.
 
