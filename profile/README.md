@@ -37,6 +37,12 @@ Read the [Optimizations guide](https://www.rightnowai.co/docs/optimizations).
 - [Companies that help enterprises own their AI model](https://www.rightnowai.co/blog/companies-that-help-you-own-your-ai-model)
 - [Speed up vLLM for your model](https://www.rightnowai.co/blog/speed-up-vllm-for-your-model)
 - [LLM inference optimization: from settings to GPU kernels](https://www.rightnowai.co/blog/llm-inference-optimization)
+- [Match an inference provider's speed on your own GPUs](https://www.rightnowai.co/blog/match-inference-provider-speed-on-your-gpus)
+- [vLLM, SGLang or TensorRT-LLM for a model you serve](https://www.rightnowai.co/blog/vllm-vs-sglang-vs-tensorrt-llm)
+- [Alternatives to TensorRT-LLM on your own GPUs](https://www.rightnowai.co/blog/tensorrt-llm-alternatives-own-gpus)
+- [When your model vendor raises prices or retires the model](https://www.rightnowai.co/blog/when-your-model-vendor-changes-the-terms)
+- [Make a local LLM run faster on your GPU](https://www.rightnowai.co/blog/make-a-local-llm-run-faster)
+- [Run a local coding model that keeps up with your agent](https://www.rightnowai.co/blog/local-coding-model-for-a-coding-agent)
 
 ## The RightNow CLI
 
