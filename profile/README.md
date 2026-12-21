@@ -1,6 +1,6 @@
 <h1 align="center">RightNow AI</h1>
 
-<p align="center"><b>RightNow AI tunes your model down to the GPU kernel for your GPU type, measures it beside the stock engine, and you buy the kit to serve it on your own GPUs.</b></p>
+<p align="center"><b>RightNow AI optimizes your model down to the GPU kernel for your GPU type, measures it beside the stock engine, and you buy the kit to serve it on your own GPUs.</b></p>
 
 <p align="center">
   <a href="https://www.rightnowai.co/docs/optimizations">Optimizations</a> &nbsp;|&nbsp;
@@ -13,11 +13,11 @@
 
 ## Optimized, then yours to serve
 
-Name the model and your GPU type. We tune its kernels, and you serve the kit.
+Name the model and your GPU type. We optimize its kernels, and you serve the kit.
 
-The work is kernel work: we fit tested kernels from our library to your model and GPU type, and build the serving setup around them. It is never only a change of server settings.
+The work is kernel work: our engine generates kernels for your model on each GPU type you name that it can run, and builds the serving setup around them. It is never only a change of server settings.
 
-Name a Hugging Face model and your GPU type, and start the run in the console. Production runs on server GPUs today; optimization on your own local machine is in development.
+Name a Hugging Face model and your GPU type, and start the run in the console. Production runs on server GPUs today.
 
 Each run measures the stock engine beside ours on the same GPU and the same load. We never promise a number before it. A change that would alter your model's outputs is never made without your yes.
 
@@ -28,6 +28,15 @@ The kit: the kernels and the serving setup for your model, to download and run o
 You keep all rights in your models, weights, data and traffic traces. RightNow uses them only for your runs, trains no model on them, and deletes them within 30 days after the run (90 from backups).
 
 Read the [Optimizations guide](https://www.rightnowai.co/docs/optimizations).
+
+## Guides
+
+- [Model optimization services for LLMs, compared](https://www.rightnowai.co/blog/model-optimization-services-compared)
+- [AI inference optimization companies: who does what](https://www.rightnowai.co/blog/ai-inference-optimization-companies)
+- [Baseten, Fireworks and Together AI alternatives on your own GPUs](https://www.rightnowai.co/blog/inference-provider-alternatives-own-gpus)
+- [Companies that help enterprises own their AI model](https://www.rightnowai.co/blog/companies-that-help-you-own-your-ai-model)
+- [Speed up vLLM for your model](https://www.rightnowai.co/blog/speed-up-vllm-for-your-model)
+- [LLM inference optimization: from settings to GPU kernels](https://www.rightnowai.co/blog/llm-inference-optimization)
 
 ## The RightNow CLI
 
