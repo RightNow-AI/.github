@@ -1,6 +1,6 @@
 <h1 align="center">RightNow AI</h1>
 
-<p align="center"><b>RightNow AI optimizes your model down to the GPU kernel for your GPU type, measures it beside the stock engine, and you buy the kit to serve it on your own GPUs.</b></p>
+<p align="center"><b>RightNow AI optimizes any AI model on any chip, down to the GPU kernel, measures it beside the stock engine, and you buy the kit to serve it on your own GPUs.</b></p>
 
 <p align="center">
   <a href="https://www.rightnowai.co/docs/optimizations">Optimizations</a> &nbsp;|&nbsp;
@@ -13,11 +13,11 @@
 
 ## Optimized, then yours to serve
 
-Name the model and your GPU type. We optimize its kernels, and you serve the kit.
+Name any AI model and the chip you run. We optimize its kernels, and you serve the kit.
 
-The work is kernel work: our engine generates kernels for your model on each GPU type you name that it can run, and builds the serving setup around them. It is never only a change of server settings.
+The work is kernel work: our engine generates kernels for your model on the chip you name, and builds the serving setup around them. It is never only a change of server settings.
 
-Name a Hugging Face model and your GPU type, and start the run in the console. Production runs on server GPUs today.
+Name the model and the chip, and start the run in the console.
 
 Each run measures the stock engine beside ours on the same GPU and the same load. We never promise a number before it. A change that would alter your model's outputs is never made without your yes.
 
