@@ -1,6 +1,6 @@
 <h1 align="center">RightNow AI</h1>
 
-<p align="center"><b>RightNow AI optimizes any AI model on any chip, down to the GPU kernel, measures it beside the stock engine, and you buy the kit to serve it on your own GPUs.</b></p>
+<p align="center"><b>RightNow AI optimizes any AI model on any chip, down to the GPU kernel, measures it beside the stock engine, and you serve the kit on your own GPUs.</b></p>
 
 <p align="center">
   <a href="https://www.rightnowai.co/docs/optimizations">Optimizations</a> &nbsp;|&nbsp;
@@ -21,7 +21,7 @@ Name the model and the chip, and start the run in the console.
 
 Each run measures the stock engine beside ours on the same GPU and the same load. We never promise a number before it. A change that would alter your model's outputs is never made without your yes.
 
-You see the run's price before you pay. You buy a kit only after you see the result, and you see its price first.
+You see the run's price before you pay. The run includes its kit when it confirms a gain that passes the output checks. There is no second payment.
 
 The kit: the kernels and the serving setup for your model, to download and run on your own GPUs. No licence check and no usage meter on your machines.
 
