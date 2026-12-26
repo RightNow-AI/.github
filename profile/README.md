@@ -17,7 +17,7 @@ Name any AI model and the chip you run. We optimize its kernels, and you serve t
 
 The work is kernel work: our engine generates kernels for your model on the chip you name, and builds the serving setup around them. It is never only a change of server settings.
 
-Name the model and the chip, and start the run in the console.
+Name the model and the chip, and start the run in the console. [The run itself works on your own GPUs](https://www.rightnowai.co/docs/optimizations/own-gpus), and the prompts, answers and files on your machine never leave it.
 
 Each run measures the stock engine beside ours on the same GPU and the same load. We never promise a number before it. A change that would alter your model's outputs is never made without your yes.
 
@@ -41,6 +41,7 @@ Read the [Optimizations guide](https://www.rightnowai.co/docs/optimizations).
 - [vLLM, SGLang or TensorRT-LLM for a model you serve](https://www.rightnowai.co/blog/vllm-vs-sglang-vs-tensorrt-llm)
 - [Alternatives to TensorRT-LLM on your own GPUs](https://www.rightnowai.co/blog/tensorrt-llm-alternatives-own-gpus)
 - [When your model vendor raises prices or retires the model](https://www.rightnowai.co/blog/when-your-model-vendor-changes-the-terms)
+- [Optimize a model on your own GPUs](https://www.rightnowai.co/docs/optimizations/own-gpus)
 - [Make a local LLM run faster on your GPU](https://www.rightnowai.co/blog/make-a-local-llm-run-faster)
 - [Run a local coding model that keeps up with your agent](https://www.rightnowai.co/blog/local-coding-model-for-a-coding-agent)
 
