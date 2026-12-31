@@ -42,6 +42,7 @@ Read the [Optimizations guide](https://www.rightnowai.co/docs/optimizations).
 - [Match an inference provider's speed on your own GPUs](https://www.rightnowai.co/blog/match-inference-provider-speed-on-your-gpus)
 - [vLLM, SGLang or TensorRT-LLM for a model you serve](https://www.rightnowai.co/blog/vllm-vs-sglang-vs-tensorrt-llm)
 - [Alternatives to TensorRT-LLM on your own GPUs](https://www.rightnowai.co/blog/tensorrt-llm-alternatives-own-gpus)
+- [Self-hosted LLM setups compared: one GPU to a cluster](https://www.rightnowai.co/blog/self-hosted-llm-setups-compared)
 - [Private AI platforms for your own servers, compared](https://www.rightnowai.co/blog/private-ai-platforms-on-your-own-servers)
 - [When your model vendor raises prices or retires the model](https://www.rightnowai.co/blog/when-your-model-vendor-changes-the-terms)
 - [Optimize a model on your own GPUs](https://www.rightnowai.co/docs/optimizations/own-gpus)
